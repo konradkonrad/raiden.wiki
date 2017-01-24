@@ -1,5 +1,5 @@
 Welcome to the raiden wiki!
-```solidity
+```C
 contract Contract {
 }
 ```
